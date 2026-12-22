@@ -1,0 +1,8 @@
+body{margin:0;background:#eef4fb;color:#102a43;font:16px/1.5 system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:2rem 1rem}
+h1{font-size:2.5rem;margin:0}
+form,label{display:grid;gap:.4rem} form{gap:1rem}
+input,select,button{font:inherit;padding:.6rem;border:1px solid #627d98;border-radius:4px}
+button{background:#14467a;color:#fff}
+section{border-top:3px solid #14467a;margin-top:2rem}
+table{width:100%;text-align:left;border-collapse:collapse}th,td{padding:.5rem 0;border-bottom:1px solid #bcccdc}
